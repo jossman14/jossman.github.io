@@ -1,406 +1,172 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DolanGan</title>
-    <!-- favicon website -->
-    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon" />
-    <!-- fontawesome css -->
-    <link rel="stylesheet" href="./css/fontawesome/css/all.css" />
-    <!-- custom css -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>DolanGan: tempat dolan dan daftar bawaan</title>
+    <meta
+      name="description"
+      content="Enam tempat untuk dolan, dari lembah gunung sampai kota malam, plus daftar bawaan yang bisa dicentang."
+    />
+    <meta name="theme-color" content="#0b2a32" />
+    <link rel="canonical" href="https://jossman14.github.io/jossman.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="DolanGan" />
+    <meta property="og:description" content="Enam tempat untuk dolan dan daftar bawaan yang bisa dicentang." />
+    <meta property="og:url" content="https://jossman14.github.io/jossman.github.io/" />
+    <meta property="og:image" content="https://jossman14.github.io/jossman.github.io/img/og.jpg" />
+    <meta property="og:image:alt" content="DolanGan di atas foto jalan kayu menuju pegunungan bersalju" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./img/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+    <link rel="preload" href="./fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/app.js" defer></script>
   </head>
 
   <body>
-    <!-- header -->
-    <header id="id">
-      <!-- nav -->
-      <nav class="navbar fixed">
-        <!-- navbar-center -->
-        <div class="navbar-center">
-          <!-- navbar-header -->
-          <div class="navbar-header">
-            <img src="./img/logo.svg" alt="logo website" class="nav-logo" />
-            <button
-              type="button"
-              class="nav-toggle"
-              id="nav-toggle"
-              aria-label="nav-toggler"
-            >
-              <i class="fas fa-bars"></i>
-            </button>
-          </div>
-          <!-- end of navbar-header -->
-          <!-- nav.links -->
-          <div class="nav-links" id="nav-links">
-            <a href="#home" class="nav-link scroll-link">home</a>
-            <a href="#about" class="nav-link scroll-link">about</a>
-            <a href="#services" class="nav-link scroll-link">services</a>
-            <a href="#featured" class="nav-link scroll-link">featured</a>
-            <a href="#gallery" class="nav-link scroll-link">gallery</a>
-          </div>
-          <!-- end of nav.links -->
-          <!-- nav-socials -->
-          <div class="nav-socials">
-            <div class="nav-icons">
-              <a href="https://www.twitter.com" class="nav-social"
-                ><i class="fab fa-twitter"></i>
-              </a>
-              <a href="https://www.facebook.com" class="nav-social"
-                ><i class="fab fa-facebook"></i>
-              </a>
-              <a href="https://www.instagram.com" class="nav-social"
-                ><i class="fab fa-instagram"></i>
-              </a>
-            </div>
-          </div>
-          <!-- end of nav-socials -->
-        </div>
-        <!-- end of navbar-center -->
-      </nav>
-      <!-- end of nav -->
-      <!-- hero -->
-      <div class="hero">
-        <div class="hero-banner">
-          <h1 class="hero-title">Continue Exploring</h1>
-          <p class="hero-text">
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta,
-            expedita corporis doloremque aliquam modi assumenda.
-          </p>
-          <a href="#featured" class="btn-white scroll-link">Explore Tours</a>
-        </div>
-      </div>
-      <!-- end of hero -->
-    </header>
-    <!-- end of header -->
-    <!-- about of section -->
-    <section class="section about" id="about">
-      <!-- title -->
-      <div class="title-wrapper">
-        <h2 class="title">about <span class="subtitle">us</span></h2>
-      </div>
-      <!-- end of title -->
-      <!-- about box center -->
-      <div class="about-center section-center">
-        <!-- image box about -->
-        <article class="about-img">
-          <img src="./img/about.jpeg" class="about-photo" alt="amazing beach" />
-        </article>
-        <!-- end of image box about -->
-        <!-- info box about -->
-        <article class="about-info">
-          <h3>explore the difference</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores
-            consequatur totam unde, veritatis et obcaecati eaque assumenda neque
-            amet adipisci.
-          </p>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores
-            consequatur totam unde, veritatis et obcaecati eaque assumenda neque
-            amet adipisci.
-          </p>
-          <a href="#" class="btn-primary scroll-link">read more</a>
-        </article>
-        <!-- end of info box about -->
-      </div>
-      <!-- end of about box center -->
-    </section>
-    <!-- end about section -->
-    <!-- services section -->
-    <section class="section services" id="services">
-      <!-- title -->
-      <div class="title-wrapper">
-        <h2 class="title">our <span class="subtitle">services</span></h2>
-      </div>
-      <!-- end of title -->
-      <!-- section-center -->
-      <div class="section-center service-center">
-        <!-- single service card -->
-        <article class="service">
-          <span class="service-icon">
-            <i class="fas fa-wallet fa-fw"></i>
-          </span>
-          <div class="service-info">
-            <h4 class="service-title">saving money</h4>
-            <p class="service-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt
-              corporis maiores dicta soluta? Quo, eos.
-            </p>
-          </div>
-        </article>
-        <!-- end of single service card -->
-        <!-- single service card -->
-        <article class="service">
-          <span class="service-icon">
-            <i class="fas fa-tree fa-fw"></i>
-          </span>
-          <div class="service-info">
-            <h4 class="service-title">endless hiking</h4>
-            <p class="service-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt
-              corporis maiores dicta soluta? Quo, eos.
-            </p>
-          </div>
-        </article>
-        <!-- end of single service card -->
-        <!-- single service card -->
-        <article class="service">
-          <span class="service-icon">
-            <i class="fas fa-socks fa-fw"></i>
-          </span>
-          <div class="service-info">
-            <h4 class="service-title">amazing comfort</h4>
-            <p class="service-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt
-              corporis maiores dicta soluta? Quo, eos.
-            </p>
-          </div>
-        </article>
-        <!-- end of single service card -->
-      </div>
-      <!-- end section-center -->
-    </section>
-    <!-- end of services section -->
-    <!-- featured section -->
-    <section class="section featured" id="featured">
-      <!-- title -->
-      <div class="title-wrapper">
-        <h2 class="title">featured <span class="subtitle">tours</span></h2>
-      </div>
-      <!-- end of title -->
-      <!-- featured-center -->
-      <div class="section-center featured-center">
-        <!-- single card -->
-        <div class="tour-card">
-          <!-- tour-image-container -->
-          <article class="tour-img-container">
-            <img src="./img/tour-1.jpeg" alt="awesome tours" class="tour-img" />
-            <p class="tour-date">august 14th, 2020</p>
-          </article>
-          <!-- end of tour-image-container -->
-          <!-- tour-footer -->
-          <article class="tour-footer">
-            <!-- tour-title -->
-            <h4 class="tour-title">Beijing Adventure</h4>
-            <!-- end of tour-title -->
-            <!-- tour-info -->
-            <div class="tour-info">
-              <p class="tour-country">
-                <span><i class="fas fa-map"></i></span>
-                China
-              </p>
-              <div class="tour-details">
-                <p class="tour-days">6 days</p>
-                <p class="tour-price">from $2100</p>
-              </div>
-            </div>
-            <!-- end of tour-info -->
-          </article>
-          <!-- end of tour-footer -->
-        </div>
-        <!-- end of single card -->
-        <!-- single card -->
-        <div class="tour-card">
-          <!-- tour-image-container -->
-          <article class="tour-img-container">
-            <img src="./img/tour-2.jpeg" alt="awesome tours" class="tour-img" />
-            <p class="tour-date">october 21th, 2020</p>
-          </article>
-          <!-- end of tour-image-container -->
-          <!-- tour-footer -->
-          <article class="tour-footer">
-            <!-- tour-title -->
-            <h4 class="tour-title">Best of Java</h4>
-            <!-- end of tour-title -->
-            <!-- tour-info -->
-            <div class="tour-info">
-              <p class="tour-country">
-                <span><i class="fas fa-map"></i></span>
-                Indonesia
-              </p>
-              <div class="tour-details">
-                <p class="tour-days">10 days</p>
-                <p class="tour-price">from $4100</p>
-              </div>
-            </div>
-            <!-- end of tour-info -->
-          </article>
-          <!-- end of tour-footer -->
-        </div>
-        <!-- end of single card -->
-        <!-- single card -->
-        <div class="tour-card">
-          <!-- tour-image-container -->
-          <article class="tour-img-container">
-            <img src="./img/tour-3.jpeg" alt="awesome tours" class="tour-img" />
-            <p class="tour-date">september 30th, 2020</p>
-          </article>
-          <!-- end of tour-image-container -->
-          <!-- tour-footer -->
-          <article class="tour-footer">
-            <!-- tour-title -->
-            <h4 class="tour-title">explore hongkong</h4>
-            <!-- end of tour-title -->
-            <!-- tour-info -->
-            <div class="tour-info">
-              <p class="tour-country">
-                <span><i class="fas fa-map"></i></span>
-                Hongkong
-              </p>
-              <div class="tour-details">
-                <p class="tour-days">8 days</p>
-                <p class="tour-price">from $3200</p>
-              </div>
-            </div>
-            <!-- end of tour-info -->
-          </article>
-          <!-- end of tour-footer -->
-        </div>
-        <!-- end of single card -->
-        <!-- single card -->
-        <div class="tour-card">
-          <!-- tour-image-container -->
-          <article class="tour-img-container">
-            <img src="./img/tour-4.jpeg" alt="awesome tours" class="tour-img" />
-            <p class="tour-date">july 7th, 2020</p>
-          </article>
-          <!-- end of tour-image-container -->
-          <!-- tour-footer -->
-          <article class="tour-footer">
-            <!-- tour-title -->
-            <h4 class="tour-title">kenya highlights</h4>
-            <!-- end of tour-title -->
-            <!-- tour-info -->
-            <div class="tour-info">
-              <p class="tour-country">
-                <span><i class="fas fa-map"></i></span>
-                Kenya
-              </p>
-              <div class="tour-details">
-                <p class="tour-days">7 days</p>
-                <p class="tour-price">from $1100</p>
-              </div>
-            </div>
-            <!-- end of tour-info -->
-          </article>
-          <!-- end of tour-footer -->
-        </div>
-        <!-- end of single card -->
-      </div>
-      <!-- end of featured-center -->
-      <!-- featured-btn -->
-      <div class="tour-link">
-        <a href="#" class="btn-primary">more tours</a>
-      </div>
-      <!-- end of featured-btn -->
-    </section>
-    <!-- end of featured section -->
-    <!-- gallery section -->
-    <section class="section gallery" id="gallery">
-      <!-- title -->
-      <div class="title-wrapper">
-        <h2 class="title">our <span class="subtitle">gallery</span></h2>
-      </div>
-      <!-- end of title -->
-      <!-- gallery center -->
-      <div class="gallery-center">
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-1.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
-        </div>
-        <!-- end of single gallery-container -->
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-2.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
-        </div>
-        <!-- end of single gallery-container -->
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-3.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
-        </div>
-        <!-- end of single gallery-container -->
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-4.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
-        </div>
-        <!-- end of single gallery-container -->
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-5.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
-        </div>
-        <!-- end of single gallery-container -->
+    <a class="skip" href="#isi">Langsung ke isi</a>
 
-        <!-- single gallery-container -->
-        <div class="image-gallery-container">
-          <img src="./img/tour-6.jpeg" alt="" class="gallery-img" />
-          <span><i class="fas fa-search"></i></span>
+    <header class="bar">
+      <a href="#home" class="brand">
+        <img src="./img/favicon.svg" alt="" width="32" height="32" />
+        DolanGan
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" hidden>
+        Menu
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Utama">
+        <a href="#about">Tentang</a>
+        <a href="#featured">Tempat</a>
+        <a href="#gallery">Foto</a>
+        <a href="#services">Bawaan</a>
+      </nav>
+    </header>
+
+    <main id="isi" tabindex="-1">
+      <section class="hero" id="home">
+        <img src="./img/main.jpeg" alt="" width="1000" height="684" fetchpriority="high" />
+        <div class="hero-text">
+          <h1>Dolan dulu,<br />pulang bawa cerita.</h1>
+          <p>Enam tempat untuk mulai membayangkan perjalanan, dan daftar bawaan supaya tidak ada yang tertinggal.</p>
+          <a href="#featured" class="btn">Lihat tempatnya</a>
         </div>
-        <!-- end of single gallery-container -->
-      </div>
-      <!-- end gallery center -->
-    </section>
-    <!-- end of gallery section -->
-    <!-- email section -->
-    <section class="section email">
-      <!-- title -->
-      <div class="title-wrapper">
-        <h2 class="title">hot <span class="subtitle">deals</span></h2>
-      </div>
-      <!-- end of title -->
-      <!-- hot-deals center -->
-      <div class="section-center deal-center">
-        <form action="https://formspree.io/xrgqevkp" method="post">
-          <div class="input-group">
-            <input
-              type="email"
-              name="email"
-              class="form-control"
-              placeholder="your email"
-            />
-            <button type="submit" class="btn-email">submit</button>
+      </section>
+
+      <section class="about wrap" id="about">
+        <h2>Apa itu dolan?</h2>
+        <div>
+          <p class="lead">
+            <span lang="jv">Dolan</span> adalah kata Jawa untuk pergi main: ke rumah teman, ke sawah sebelah, atau ke
+            negeri orang.
+          </p>
+          <p>
+            Halaman ini dibuat untuk latihan HTML, CSS, dan JavaScript. Tidak ada paket wisata yang dijual dan tidak ada
+            data yang dikirim ke mana pun.
+          </p>
+        </div>
+      </section>
+
+      <section class="places wrap" id="featured">
+        <div class="head">
+          <h2>Tempat untuk dolan</h2>
+          <div class="filters" id="filters" role="group" aria-label="Saring tempat" hidden>
+            <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+            <button type="button" data-filter="alam" aria-pressed="false">Alam</button>
+            <button type="button" data-filter="satwa" aria-pressed="false">Satwa</button>
+            <button type="button" data-filter="kota" aria-pressed="false">Kota &amp; bangunan</button>
           </div>
-        </form>
-      </div>
-      <!-- end of hot-deals center -->
-    </section>
-    <!-- end of email section -->
-    <!-- footer -->
-    <footer class="section footer">
-      <!-- footer links -->
-      <div class="footer-links">
-        <a href="#home" class="footer-link scroll-link">home</a>
-        <a href="#about" class="footer-link scroll-link">about</a>
-        <a href="#services" class="footer-link scroll-link">services</a>
-        <a href="#featured" class="footer-link scroll-link">featured</a>
-        <a href="#gallery" class="footer-link scroll-link">gallery</a>
-      </div>
-      <!-- footer-icon -->
-      <div class="footer-icons">
-        <a href="https://www.twitter.com" class="footer-icon"
-          ><i class="fab fa-twitter"></i>
-        </a>
-        <a href="https://www.facebook.com" class="footer-icon"
-          ><i class="fab fa-facebook"></i>
-        </a>
-        <a href="https://www.instagram.com" class="footer-icon"
-          ><i class="fab fa-instagram"></i>
-        </a>
-      </div>
-      <!-- footer-text -->
-      <p class="footer-text">
-        copyright <span>&copy; Backroads Travel Tours Company</span> 2015 -
-        <span id="year"> 20223</span>. All Rights Reserved
-      </p>
+        </div>
+        <p class="sr" id="filter-status" role="status"></p>
+        <ul class="grid" id="places">
+          <li data-kind="alam" class="wide">
+            <img src="./img/tour-1.jpeg" alt="Rumah-rumah berdinding putih di lereng hijau, di bawah puncak bersalju" width="800" height="450" loading="lazy" />
+            <h3>Desa di lembah gunung</h3>
+            <p>Udara tipis bikin cepat lelah. Sisihkan satu hari untuk menyesuaikan diri sebelum jalan jauh.</p>
+          </li>
+          <li data-kind="alam">
+            <img src="./img/tour-2.jpeg" alt="Seorang perempuan duduk bersila di jalan kecil di antara sawah dan pohon kelapa" width="800" height="450" loading="lazy" />
+            <h3>Jalan kecil di tepi sawah</h3>
+            <p>Datang pagi, sebelum terik. Untuk berfoto, menepi dulu: jalan desa tetap dilewati motor.</p>
+          </li>
+          <li data-kind="kota">
+            <img src="./img/tour-3.jpeg" alt="Gedung-gedung tinggi yang menyala pada malam hari, dilihat dari atas" width="800" height="450" loading="lazy" />
+            <h3>Hong Kong malam hari</h3>
+            <p>Naik ke tempat tinggi sebelum matahari terbenam, lalu tunggu lampu kotanya menyala.</p>
+          </li>
+          <li data-kind="satwa" class="wide">
+            <img src="./img/tour-4.jpeg" alt="Gajah berselimut debu merah menyemburkan tanah dengan belalainya" width="800" height="450" loading="lazy" />
+            <h3>Gajah merah di sabana Afrika</h3>
+            <p>Warnanya berasal dari tanah. Gajah mandi debu untuk melindungi kulit dari matahari dan serangga.</p>
+          </li>
+          <li data-kind="satwa" class="wide">
+            <img src="./img/tour-5.jpeg" alt="Dua zebra berdiri berdempetan di semak hijau" width="800" height="450" loading="lazy" />
+            <h3>Zebra di padang rumput</h3>
+            <p>Bawa teropong dan tetap di kendaraan. Belang tiap zebra berbeda, seperti sidik jari.</p>
+          </li>
+          <li data-kind="kota">
+            <img src="./img/tour-6.jpeg" alt="Taj Mahal dari depan, dengan kolam panjang di tengah taman" width="800" height="450" loading="lazy" />
+            <h3>Taj Mahal, Agra</h3>
+            <p>Tutup setiap Jumat untuk kunjungan umum. Datang saat matahari terbit supaya lebih lengang.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <h2 class="wrap">Foto</h2>
+        <ul id="photos">
+          <li><a href="./img/about.jpeg"><img src="./img/about.jpeg" alt="Pantai berpasir dengan batu hitam dan pohon kelapa" width="1000" height="751" loading="lazy" /></a></li>
+          <li><a href="./img/main.jpeg"><img src="./img/main.jpeg" alt="Jalan kayu berkelok menuju pegunungan bersalju" width="1000" height="684" loading="lazy" /></a></li>
+          <li><a href="./img/tour-1.jpeg"><img src="./img/tour-1.jpeg" alt="Desa di lereng gunung" width="800" height="450" loading="lazy" /></a></li>
+          <li><a href="./img/tour-2.jpeg"><img src="./img/tour-2.jpeg" alt="Jalan kecil di antara sawah" width="800" height="450" loading="lazy" /></a></li>
+          <li><a href="./img/tour-3.jpeg"><img src="./img/tour-3.jpeg" alt="Hong Kong pada malam hari" width="800" height="450" loading="lazy" /></a></li>
+          <li><a href="./img/tour-4.jpeg"><img src="./img/tour-4.jpeg" alt="Gajah mandi debu merah" width="800" height="450" loading="lazy" /></a></li>
+          <li><a href="./img/tour-5.jpeg"><img src="./img/tour-5.jpeg" alt="Dua zebra di semak hijau" width="800" height="450" loading="lazy" /></a></li>
+          <li><a href="./img/tour-6.jpeg"><img src="./img/tour-6.jpeg" alt="Taj Mahal dan kolamnya" width="800" height="450" loading="lazy" /></a></li>
+        </ul>
+      </section>
+
+      <section class="pack wrap" id="services">
+        <div>
+          <h2>Sebelum berangkat</h2>
+          <p>Centang yang sudah masuk tas. Daftarnya tersimpan di peramban ini saja.</p>
+          <p class="count" id="pack-status" role="status"></p>
+          <button type="button" class="btn-line" id="pack-reset" hidden>Kosongkan centang</button>
+        </div>
+        <ul id="pack">
+          <li><label><input type="checkbox" value="identitas" /> KTP atau paspor, dan salinannya</label></li>
+          <li><label><input type="checkbox" value="tiket" /> Tiket dan alamat penginapan yang bisa dibuka tanpa internet</label></li>
+          <li><label><input type="checkbox" value="obat" /> Obat pribadi</label></li>
+          <li><label><input type="checkbox" value="uang" /> Uang tunai secukupnya</label></li>
+          <li><label><input type="checkbox" value="daya" /> Pengisi daya dan colokan yang cocok</label></li>
+          <li><label><input type="checkbox" value="minum" /> Botol minum isi ulang</label></li>
+          <li><label><input type="checkbox" value="hujan" /> Jas hujan atau jaket</label></li>
+          <li><label><input type="checkbox" value="kabar" /> Kabar ke orang rumah: pergi ke mana, pulang kapan</label></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>DolanGan, halaman latihan. <a href="https://github.com/jossman14/jossman.github.io">Kode di GitHub</a></p>
+      <a href="#home">Kembali ke atas</a>
     </footer>
-    <!-- end of footer -->
-    <!-- js -->
-    <script src="./js/app.js"></script>
+
+    <dialog id="viewer" aria-label="Foto">
+      <figure>
+        <img id="viewer-img" alt="" />
+        <figcaption id="viewer-text" aria-live="polite"></figcaption>
+      </figure>
+      <div class="viewer-nav">
+        <button type="button" id="viewer-prev">Sebelumnya</button>
+        <button type="button" id="viewer-next">Berikutnya</button>
+        <button type="button" id="viewer-close">Tutup</button>
+      </div>
+    </dialog>
   </body>
 </html>
