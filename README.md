@@ -1,18 +1,29 @@
 # DolanGan
 
-Latihan landing page statis untuk situs tur/wisata bernama "DolanGan" (konten masih berupa teks *lorem ipsum* dan data tur contoh), di-host dengan GitHub Pages.
+Halaman statis tentang tempat untuk dolan (bahasa Jawa: pergi main), dibuat untuk latihan HTML, CSS, dan JavaScript. Tidak ada paket wisata yang dijual.
 
-## Isi Halaman
-Home, About, Services, Featured Tours, Gallery, Footer.
+Situs: https://jossman14.github.io/jossman.github.io/
 
-## Tech Stack
-HTML, CSS, JavaScript (`js/app.js`: toggle navbar, navbar tetap saat scroll, smooth scroll), Font Awesome. `_config.yml` mengatur tema Jekyll `jekyll-theme-cayman` untuk GitHub Pages.
+## Isi
 
-## Struktur
-- `index.html` — halaman utama
-- `css/` — `style.css` dan Font Awesome
-- `js/app.js` — skrip halaman
-- `img/` — gambar latar, logo, foto tur
+- Enam tempat yang bisa disaring menurut jenisnya.
+- Galeri foto dengan penampil bawaan peramban (`<dialog>`), bisa dipakai dengan tombol panah dan Esc.
+- Daftar bawaan yang centangnya tersimpan di peramban pengunjung (`localStorage`).
 
-## Menjalankan
-Buka `index.html` langsung di browser.
+Tema terang dan gelap mengikuti pengaturan perangkat. Tanpa JavaScript, semua isi tetap terbaca dan fotonya tetap bisa dibuka.
+
+## Susunan
+
+- `index.html`, `css/style.css`, `js/app.js`: seluruh halaman, tanpa langkah build.
+- `img/`: foto, ikon, dan gambar pratinjau tautan. Asal dan lisensi foto lama tidak tercatat.
+- `fonts/`: Familjen Grotesk (SIL OFL 1.1).
+- `tools/periksa.py`: memeriksa tautan, jangkar, id, teks alternatif, dan sumber luar.
+
+## Menjalankan dan memeriksa
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+python3 tools/periksa.py
+```
+
+Push ke `master` langsung menerbitkan situs lewat GitHub Pages.
